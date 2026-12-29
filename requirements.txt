@@ -1,0 +1,1 @@
+# Pure Python standard library (sqlite3 + http.server) - zero external packages required
