@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="selBg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#092324"/>
+      <stop offset="100%" stop-color="#175959"/>
+    </linearGradient>
+    <linearGradient id="selGold" x1="14" y1="14" x2="50" y2="50" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F7E7CE"/>
+      <stop offset="50%" stop-color="#C69F66"/>
+      <stop offset="100%" stop-color="#9A743E"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer hexagonal crest -->
+  <path d="M32 3L57 17.5V46.5L32 61L7 46.5V17.5L32 3Z" fill="url(#selBg)" stroke="url(#selGold)" stroke-width="2.2"/>
+  <!-- Inner subtle ring -->
+  <circle cx="32" cy="32" r="21" stroke="rgba(110, 231, 183, 0.22)" stroke-width="1"/>
+  <!-- Stylized tooth silhouette -->
+  <path d="M22 18C17.8 18 15.5 21.6 16 26.8C16.5 32.2 19 37 20.5 43.2C21.3 46.6 22.8 48 24.7 48C26.5 48 27.5 44.6 28.7 41.4C29.7 38.8 30.8 37.8 32 37.8C33.2 37.8 34.3 38.8 35.3 41.4C36.5 44.6 37.5 48 39.3 48C41.2 48 42.7 46.6 43.5 43.2C45 37 47.5 32.2 48 26.8C48.5 21.6 46.2 18 42 18C38.4 18 35.8 20.2 32 20.2C28.2 20.2 25.6 18 22 18Z" fill="#FAF9F6" stroke="url(#selGold)" stroke-width="1.8"/>
+  <!-- Mediterranean smile arc across crown -->
+  <path d="M22.5 28.5C25.5 32.2 38.5 32.2 41.5 28.5" stroke="#2A9D8F" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Sparkle star -->
+  <path d="M45 14L46.2 17L49.2 18.2L46.2 19.4L45 22.4L43.8 19.4L40.8 18.2L43.8 17L45 14Z" fill="#6EE7B7"/>
+</svg>
